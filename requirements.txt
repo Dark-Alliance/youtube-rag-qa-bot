@@ -1,0 +1,19 @@
+# Web UI
+gradio>=4.44.0,<6.0.0
+
+# Environment variable loading (.env)
+python-dotenv>=1.0.0,<2.0.0
+
+# YouTube transcript extraction (v1.x API: YouTubeTranscriptApi().list() & .text/.start snippets)
+youtube-transcript-api>=1.0.0,<2.0.0
+
+# LangChain stack (pinned to 0.3.x for compatibility with langchain.chains / text_splitter / prompts)
+langchain>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-ibm>=0.3.0,<0.4.0
+
+# IBM watsonx.ai SDK
+ibm-watsonx-ai>=1.1.0,<2.0.0
+
+# Vector database (CPU build for local similarity search)
+faiss-cpu>=1.8.0,<2.0.0
